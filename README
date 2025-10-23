@@ -1,0 +1,40 @@
+ACTIVIDAD III
+Teniendo en cuenta que ya creamos un base de datos llamada inventory de ahí partiremos
+con la nueva actividad que es hacer ejemplos de relaciones. 
+
+La tabla estaba compuesta por:
+-Brands.
+-Categories.
+-Products.
+
+ Ahora le agregamos las siguientes tablas para poder hacer los ejemplos de relaciones:
+-Logos.
+-Labels.
+-Cuystomers.
+-Media.
+-Commets.
+-Lists_wishes.
+-Products_labels.
+-Products_lists.
+
+ Relaciones 1 a 1:
+-Si cada marca tuviera un logo único, de acá creamos otra tabla adicional.
+
+Relaciones n a 1:
+-Una categoría puede tener múltiples productos. Cada producto pertenece a una sola
+categoría.
+
+ Relaciones n a n:
+-Los productos pueden tener múltiples etiquetas y una etiqueta puede estar asociada a
+múltiples productos. Para esto se necesita una tabla intermedia.
+
+Relaciones 1 a 1 polimórficas:
+- Un producto puede tener una imagen o un video. Se podría tener una tabla que almacene
+ambos tipos de medios.
+
+Relaciones n a 1 polimórficas:
+-Un producto puede tener múltiples comentarios que pueden ser de diferentes clientes.
+
+Relaciones n a n polimórficas:
+-Un producto puede estar en múltiples listas de deseos de diferentes clientes.
+
